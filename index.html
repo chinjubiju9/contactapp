@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact List Manager</title>
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glow:hover {
+      box-shadow: 0 0 20px rgb(165, 211, 233); 
+    }
+  </style>
+</head>
+<body class="bg-sky-900 min-h-screen flex items-center justify-center">
+
+  <!-- Contact Manager Container -->
+  <div class="bg-emerald-100 rounded-3xl shadow-2xl p-6 w-96 border border-purple-300 glow transition duration-300">
+    <h1 class="text-2xl font-bold text-cyan-500 text-center mb-4">
+  <i class="fa-solid fa-address-book mr-2"></i> Contact List
+</h1>
+
+    <!-- Form -->
+    <div class="mb-4">
+      <input type="text" id="name" placeholder="Name"
+        class="w-full mb-2 p-2 rounded-lg border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400" />
+      <input type="text" id="number" placeholder="Phone Number"
+        class="w-full mb-2 p-2 rounded-lg border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400" />
+      <button id="submitBtn" onclick="addOrSaveContact()"
+        class="w-full bg-cyan-500 text-white py-2 rounded-xl hover:bg-cyan-600 glow">
+        Add Contact
+      </button>
+      <!-- Message Box -->
+      <p id="message" class="text-center mt-2 font-medium"></p>
+    </div>
+
+    <!-- Contact List -->
+    <ul id="contactList" class="space-y-3"></ul>
+  </div>
+<script src="./script.js"></script>
+  
+
+</body>
+</html>
